@@ -37,5 +37,5 @@ Proxy HTTP ligero en Python (sin dependencias externas) diseñado para gestionar
 
 1. Clona el repositorio o descarga el script:
    ```bash
-   git clone [https://github.com/TU_USUARIO/TU_REPO.git](https://github.com/TU_USUARIO/TU_REPO.git)
-   cd TU_REPO
+   git clone [https://github.com/boxplusteam/ACEXY-LIGERO.git](https://github.com/boxplusteam/ACEXY-LIGERO.git)
+   cd ACEXY-LIGERO/
