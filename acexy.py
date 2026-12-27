@@ -490,7 +490,7 @@ def reescribir_hls(texto: str, origen: str) -> str:
 CANALES_FILE = os.path.join(ROOT, "canales.json")
 USUARIO_PANEL = "ACEXY"
 ID_RE = re.compile(r"(?<![0-9a-fA-F])[0-9a-fA-F]{40}(?![0-9a-fA-F])")
-MAX_PRECARGA = 2
+MAX_PRECARGA = float("inf")  # sin límite de canales en precarga
 
 CANALES_LOCK = threading.Lock()
 CONEXIONES_LOCK = threading.Lock()
